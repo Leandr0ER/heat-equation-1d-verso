@@ -1,0 +1,23 @@
+.DS_Store
+.lake
+_out
+_site
+/out
+/blog-examples/4.0.0/build
+/blog-examples/4.0.0/lake-packages
+lake-packages
+/slides/_slides/
+
+# Plantillas y scripts de verso-templates que no se usan (solo se versiona basic-book)
+/.github/
+/basic-blog/
+/blog-features/
+/package-docs/
+/slides/
+/test/
+/textbook/
+/generate.sh
+/ruff.toml
+/update-lean-version.sh
+/verso-init.ps1
+/verso-init.sh

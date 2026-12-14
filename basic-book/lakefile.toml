@@ -1,0 +1,10 @@
+name = "basic-book"
+defaultTargets = ["Book"]
+
+[[require]]
+name = "verso"
+git = "https://github.com/leanprover/verso"
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "Book"
