@@ -9,7 +9,10 @@ lake-packages
 /slides/_slides/
 
 # Plantillas y scripts de verso-templates que no se usan (solo se versiona basic-book)
-/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/pages.yml
 /basic-blog/
 /blog-features/
 /package-docs/
